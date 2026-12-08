@@ -72,25 +72,90 @@ Channex is a white-label hotel channel manager API that gives Property Managemen
 
 Everything profiled for Channex is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/channex/](https://apis.io/providers/channex/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (29)
 
 - [Channex ARI API](https://apis.io/apis/channex/channex-ari-api/) — Availability, Rates, and Inventory (restrictions).
 - [Channex Bookings API](https://apis.io/apis/channex/channex-bookings-api/) — Retrieve and manage bookings and booking revisions.
-- [Channex Channels API](https://apis.io/apis/channex/channex-channels-api/) — Manage OTA distribution channels.
 - [Channex Properties API](https://apis.io/apis/channex/channex-properties-api/) — Manage properties (hotels, apartments, vacation rentals).
 - [Channex Rate Plans API](https://apis.io/apis/channex/channex-rate-plans-api/) — Manage pricing plans for room types.
 - [Channex Room Types API](https://apis.io/apis/channex/channex-room-types-api/) — Manage room types under a property.
 - [Channex Webhooks API](https://apis.io/apis/channex/channex-webhooks-api/) — Manage event notification callbacks.
+- [Channex Applications API](https://apis.io/apis/channex/channex-applications-api/) — Applications extending Channex (PCI, Messages, payment and PMS integrations): the available catalog and per-property installations.
+- [Channex Authentication API](https://apis.io/apis/channex/channex-authentication-api/) — User accounts and sessions: sign-up and confirmation, sign-in with multi-factor verification, OAuth session exchange, token refresh, sign-out, and password…
+- [Channex Authorize.net App API](https://apis.io/apis/channex/channex-authorize-net-app-api/) — Authorize.net Application actions: tokenize a booking's card into an Authorize.net customer profile.
+- [Channex Booking CRS API](https://apis.io/apis/channex/channex-booking-crs-api/) — Creating and updating bookings from your own system rather than receiving them from a channel, including bookings that originated at an OTA. Requires the…
+- [Channex Booking Messages API](https://apis.io/apis/channex/channex-booking-messages-api/) — Chat with guests at the booking level: read and send the messages of a booking, and fetch them from the channel on demand. Requires the Messages & Reviews…
+- [Channex Booking Payments API](https://apis.io/apis/channex/channex-booking-payments-api/) — Payments of a booking: list them and process charges, pre-authorizations, settlements, voids, and refunds. Requires the Payments application installed on…
+- [Channex Booking Payouts API](https://apis.io/apis/channex/channex-booking-payouts-api/) — What Booking.com pays out for a booking: the payout details, the price breakdown behind them, and the bank transfer payout. Available for bookings that came…
+- [Channex Booking Reporting API](https://apis.io/apis/channex/channex-booking-reporting-api/) — Reports sent back to the OTA about what happened with a booking: a guest no-show, invalid credit card details, a cancellation caused by them, a change of…
+- [Channex Channel Availability Rules API](https://apis.io/apis/channex/channex-channel-availability-rules-api/) — Availability overrides (stop-sales, offsets, caps) for specific Room Types and Channels over a date range — closing out a channel for a holiday week, or…
+- [Channex Facilities API](https://apis.io/apis/channex/channex-facilities-api/) — Read-only dictionary of property- and room-type-level facilities (amenities). Channex maintains both dictionaries; they cannot be added to through the API.…
+- [Channex Group Users API](https://apis.io/apis/channex/channex-group-users-api/) — Manage Group Users — a user's membership of a Group, which grants them access to every Property in it. A membership carries a role and, optionally, access…
+- [Channex Groups API](https://apis.io/apis/channex/channex-groups-api/) — Manage Groups — sets of Properties you manage together, and the users who may reach them. Every Property belongs to at least one Group and may belong to…
+- [Channex Hotel Policies API](https://apis.io/apis/channex/channex-hotel-policies-api/) — Manage Hotel Policies — general property rules: check-in/out windows, guest limits, internet, parking, pets, and smoking. A policy belongs to one property,…
+- [Channex Live Feed API](https://apis.io/apis/channex/channex-live-feed-api/) — Feed of notable account events (new bookings, synchronization errors, guest requests): list and read them, and resolve actionable guest requests.
+- [Channex Payment App API](https://apis.io/apis/channex/channex-payment-app-api/) — Payment Application actions: connect and manage payment providers, report on transactions, and export them to CSV.
+- [Channex Photos API](https://apis.io/apis/channex/channex-photos-api/) — Upload and manage Property and RoomType photos.
+- [Channex Property Users API](https://apis.io/apis/channex/channex-property-users-api/) — Manage Property Users — a user's access to a single Property. An access carries a role and, optionally, access policy overrides on top of it, and ownership…
+- [Channex Reference Data API](https://apis.io/apis/channex/channex-reference-data-api/) — Static reference lists: time zones and supported currencies.
+- [Channex Stripe Tokenization App API](https://apis.io/apis/channex/channex-stripe-tokenization-app-api/) — Stripe Tokenization Application actions: tokenize a booking's card into a Stripe token or payment method.
+- [Channex Tasks API](https://apis.io/apis/channex/channex-tasks-api/) — Read-only log of asynchronous tasks processed for a Property (channel syncs, scheduled updates), with timing and outcome.
+- [Channex Tax Sets API](https://apis.io/apis/channex/channex-tax-sets-api/) — Manage Tax Sets — named groups of Taxes applied to Rate Plans, with the order the taxes are calculated in. The first set of a Property becomes its default…
+- [Channex Taxes API](https://apis.io/apis/channex/channex-taxes-api/) — Manage Taxes — individual charges (VAT, city tax, fees) applicable to a Rate Plan or Property. Taxes reach a Rate Plan grouped in a Tax Set.
+- [Channex Webhook Signing Keys API](https://apis.io/apis/channex/channex-webhook-signing-keys-api/) — HMAC keys that sign webhook deliveries, so that a receiving endpoint can tell that a callback came from Channex and that its body was not altered on the…
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Channex Webhooks](https://apis.io/asyncapis/channex/channex-webhooks/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Channex Agentic Access](https://apis.io/agentic-access/channex/channex-agentic-access/)
+
+#### JSON Schema (97)
+
+The data models the API reads and writes.
+
+- [Applications.ApplicationInstallationCreateRequest](https://apis.io/schemas/channex/channex-applications-application-installation-create-request/)
+- [Applications.ApplicationInstallationResource](https://apis.io/schemas/channex/channex-applications-application-installation-resource/)
+- [Applications.ApplicationResource](https://apis.io/schemas/channex/channex-applications-application-resource/)
+- [Applications.InstalledApplicationResource](https://apis.io/schemas/channex/channex-applications-installed-application-resource/)
+- [Authentication.CurrentUserResource](https://apis.io/schemas/channex/channex-authentication-current-user-resource/)
+- [AuthorizeNet.AuthorizeNetCustomerDocument](https://apis.io/schemas/channex/channex-authorize-net-authorize-net-customer-document/)
+- [AuthorizeNet.AuthorizeNetCustomerRequest](https://apis.io/schemas/channex/channex-authorize-net-authorize-net-customer-request/)
+- [BookingPayments.PaymentAmountRequest](https://apis.io/schemas/channex/channex-booking-payments-payment-amount-request/)
+- [BookingPayments.PaymentDocument](https://apis.io/schemas/channex/channex-booking-payments-payment-document/)
+- [BookingPayments.PaymentIdRequest](https://apis.io/schemas/channex/channex-booking-payments-payment-id-request/)
+- [BookingPayments.PaymentListDocument](https://apis.io/schemas/channex/channex-booking-payments-payment-list-document/)
+- [BookingPayments.RefundPaymentRequest](https://apis.io/schemas/channex/channex-booking-payments-refund-payment-request/)
+- [BookingRevisions.BookingRevision](https://apis.io/schemas/channex/channex-booking-revisions-booking-revision/)
+- [BookingRevisions.BookingRevisionRelationships](https://apis.io/schemas/channex/channex-booking-revisions-booking-revision-relationships/)
+- [Bookings.BookingComBankTransferPayout](https://apis.io/schemas/channex/channex-bookings-booking-com-bank-transfer-payout/)
+- [Bookings.BookingComPayoutDetails](https://apis.io/schemas/channex/channex-bookings-booking-com-payout-details/)
+- [Bookings.BookingComPriceBreakdown](https://apis.io/schemas/channex/channex-bookings-booking-com-price-breakdown/)
+- [Bookings.BookingCreateRequest](https://apis.io/schemas/channex/channex-bookings-booking-create-request/)
+- [Bookings.BookingResource](https://apis.io/schemas/channex/channex-bookings-booking-resource/)
+- [Bookings.BookingShortResource](https://apis.io/schemas/channex/channex-bookings-booking-short-resource/)
+- [Bookings.BookingUpdateRequest](https://apis.io/schemas/channex/channex-bookings-booking-update-request/)
+- [Bookings.GuestMisconductRequest](https://apis.io/schemas/channex/channex-bookings-guest-misconduct-request/)
+- [Bookings.MisconductCategories](https://apis.io/schemas/channex/channex-bookings-misconduct-categories/)
+- [Bookings.NoShowReportRequest](https://apis.io/schemas/channex/channex-bookings-no-show-report-request/)
+- [Bookings.StayChangeRequest](https://apis.io/schemas/channex/channex-bookings-stay-change-request/)
+- …and 72 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Channex Context](https://apis.io/jsonld/channex/channex-context/)
 
 #### Collections (8)
 
@@ -104,6 +169,12 @@ Postman and Open Collection request collections.
 - [Channex ARI Rate Plans API](https://apis.io/collections/channex/open-channex-rate-plans-api/)
 - [Channex ARI Room Types API](https://apis.io/collections/channex/open-channex-room-types-api/)
 - [Channex ARI Webhooks API](https://apis.io/collections/channex/open-channex-webhooks-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Channex API Rules](https://apis.io/rules/channex/channex-rules/)
 
 #### Security (2)
 
@@ -137,35 +208,40 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://channex.io/)
 - [Documentation](https://docs.channex.io/)
+- [Getting started](https://help.channex.io/en/collections/6458415-setup-and-onboarding)
+- [API reference](https://docs.channex.io/api-v.1-documentation/api-reference)
 - [Pricing](https://channex.io/pricing)
+- [Support](https://help.channex.io/en/)
+- [Changelog](https://docs.channex.io/changelog)
 - [Blog](https://channex.io/blog)
+- [Privacy policy](https://channex.io/privacy)
 - [GitHub](https://github.com/ChannexIO)
 
 ## API Evangelist rating
 
-**Kin Score 35.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 49.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 34.2 |
+| Discoverability | 73.2 |
+| Contract quality | 68.1 |
+| Contract governance | 13.6 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 25.0 |
-| Access clarity | 42.1 |
+| Access clarity | 34.0 |
 
-**Agent readiness 21.5** — agent-aware
+**Agent readiness 34.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | documented (partial credit) |
+| Reversibility Documented | verified |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -177,8 +253,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/channex/](https://apis.io/providers/channex/).
 
